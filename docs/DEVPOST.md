@@ -1,6 +1,6 @@
 # Unasked
 
-**Stuck? Unasked asks which numbers you used, what you did with them and what you got. Then it puts that in a message, so a friend has somewhere to start.** [Try it in three minutes](https://unasked-zeta.vercel.app). No sign-up, nothing to install, no AI running.
+**Stuck? Unasked asks which numbers you used, what you did with them and what you got. Then it puts that in a message, so a friend has somewhere to start.** [Try it in three minutes](https://unasked-zeta.vercel.app), or take the [five-minute tour](https://github.com/Krishiv1611/unasked/blob/main/docs/JUDGES.md). No sign-up, nothing to install, no AI running.
 
 ## A friend texts you for help
 
@@ -25,7 +25,7 @@ A wrong answer doesn’t show where someone got lost. So the friend guesses, or 
 
 - **Stuck students rarely say where.** UCLA researchers recorded seventh-graders working in groups on percentages. **Of the 47 who needed help, 39 never asked a specific question.** When that happened, the authors write, “groups had difficulty determining students’ areas of uncertainty” ([Webb and others, 2004](https://cresst.org/wp-content/uploads/R627.pdf)).
 - **It goes with learning.** In that same unit, students who asked more specific questions scored higher on the test afterwards. That doesn’t prove one caused the other, and a specific question isn’t quite the same as saying what you tried.
-- **It’s bigger than one school.** Across classroom studies in several countries, a whole class asked about three questions an hour. One reason the authors give is that students struggle to spot what they don’t know ([Graesser and Person, 1994](https://eric.ed.gov/?id=EJ482577)).
+- **It’s bigger than one school.** Across classroom studies in several countries, a whole class asked about three questions an hour. One reason the authors give is that students struggle to spot what they don’t know ([Graesser and Person, 1994](https://doi.org/10.3102/00028312031001104)).
 
 ## Where the idea came from
 

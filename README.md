@@ -123,7 +123,7 @@ We wrote the six examples for the jacket problem with help from an AI assistant,
 
 ## Earlier work
 
-[Webb and others (2004)](https://cresst.org/wp-content/uploads/R627.pdf) recorded seventh-graders working in groups on percentages. [Graesser and Person (1994)](https://eric.ed.gov/?id=EJ482577) looked at how rarely students ask questions in class. [HelpCoach (2026)](https://arxiv.org/abs/2609.28918) is the closest earlier work we know. It helps students ask a chatbot. We care about the person who reads the message.
+[Webb and others (2004)](https://cresst.org/wp-content/uploads/R627.pdf) recorded seventh-graders working in groups on percentages. [Graesser and Person (1994)](https://doi.org/10.3102/00028312031001104) looked at how rarely students ask questions in class. [HelpCoach (2026)](https://arxiv.org/abs/2609.28918) is the closest earlier work we know. It helps students ask a chatbot. We care about the person who reads the message.
 
 ## Run it
 
