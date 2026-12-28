@@ -1,0 +1,38 @@
+{
+  "ranOn": "28 December 2026",
+  "people": 25,
+  "right": 10,
+  "noAnswer": 4,
+  "wrong": [
+    {
+      "answer": "60",
+      "people": 4
+    },
+    {
+      "answer": "75",
+      "people": 3
+    },
+    {
+      "answer": "70",
+      "people": 2
+    },
+    {
+      "answer": "10",
+      "people": 1
+    },
+    {
+      "answer": "50",
+      "people": 1
+    }
+  ],
+  "tooFew": false,
+  "messages": null,
+  "unreported": {
+    "people": 15,
+    "send": {
+      "first": 2,
+      "second": 13,
+      "neither": 0
+    }
+  }
+}

@@ -1,0 +1,94 @@
+.picker {
+  border: 1px solid var(--line);
+  border-radius: 0.75rem;
+  background: var(--white);
+  padding: 0 0.85rem;
+  min-width: 0;
+}
+
+.summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--pen-deep);
+  min-height: 2.75rem;
+  padding: 0.65rem 0;
+  overflow-wrap: anywhere;
+}
+
+.panel {
+  display: grid;
+  gap: 0.75rem;
+  padding: 0.15rem 0 0.85rem;
+}
+
+.prompt {
+  font-size: 0.9375rem;
+  color: var(--soft);
+}
+
+.words {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.word {
+  min-width: 2.75rem;
+  min-height: 2.75rem;
+  max-width: 100%;
+  padding: 0.45rem 0.7rem;
+  background: var(--white);
+  border: 1.5px solid var(--line);
+  border-radius: 0.5rem;
+  color: var(--ink);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+  text-align: center;
+}
+
+.word:hover {
+  border-color: var(--pen);
+  background: #edf2ff;
+}
+
+.word[aria-pressed="true"] {
+  background: var(--marker);
+  border: 2px solid var(--ink);
+  color: var(--ink);
+  font-weight: 700;
+}
+
+.readback {
+  display: grid;
+  gap: 0.55rem;
+  min-width: 0;
+}
+
+.quote {
+  font-size: 1.2rem;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.mark {
+  border: 1.5px solid var(--ink);
+}
+
+.reflect {
+  font-size: 0.9375rem;
+  color: var(--soft);
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+@media (forced-colors: active) {
+  .word[aria-pressed="true"],
+  .mark {
+    forced-color-adjust: none;
+    color: #1b2445;
+  }
+}

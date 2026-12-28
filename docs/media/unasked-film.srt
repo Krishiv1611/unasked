@@ -1,0 +1,160 @@
+1
+00:00:00,700 --> 00:00:01,883
+Your phone lights up.
+
+2
+00:00:01,963 --> 00:00:03,190
+A classmate is stuck.
+
+3
+00:00:03,500 --> 00:00:04,993
+I got seventy-five dollars.
+
+4
+00:00:05,073 --> 00:00:06,403
+I'm stuck on step two.
+
+5
+00:00:06,483 --> 00:00:07,359
+Can I get a hint?
+
+6
+00:00:07,619 --> 00:00:08,693
+What do you write back?
+
+7
+00:00:09,053 --> 00:00:09,914
+You can't tell.
+
+8
+00:00:09,994 --> 00:00:12,828
+Because two different students could send you exactly that.
+
+9
+00:00:13,038 --> 00:00:15,511
+One added a quarter of the sale price back on.
+
+10
+00:00:15,671 --> 00:00:19,278
+The other read seventy-five percent as seventy-five dollars.
+
+11
+00:00:19,488 --> 00:00:20,369
+Same words.
+
+12
+00:00:20,449 --> 00:00:21,308
+Different help.
+
+13
+00:00:21,668 --> 00:00:22,974
+So add one sentence.
+
+14
+00:00:23,054 --> 00:00:24,708
+Now you can see what they're thinking.
+
+15
+00:00:24,788 --> 00:00:26,555
+And you know which question to ask.
+
+16
+00:00:26,815 --> 00:00:28,030
+Swap that sentence.
+
+17
+00:00:28,110 --> 00:00:29,532
+And the right reply flips.
+
+18
+00:00:30,392 --> 00:00:32,319
+This happens in real classrooms.
+
+19
+00:00:32,399 --> 00:00:38,035
+In one study at UCLA, forty-seven seventh graders needed help with percentages.
+
+20
+00:00:38,115 --> 00:00:41,218
+Thirty-nine of them never asked a specific question.
+
+21
+00:00:41,628 --> 00:00:44,888
+So we built Unasked, and tried it with twenty-five adults.
+
+22
+00:00:44,968 --> 00:00:46,137
+Fifteen got stuck.
+
+23
+00:00:46,217 --> 00:00:49,704
+And thirteen of those would rather send the message they wrote with Unasked.
+
+24
+00:00:50,114 --> 00:00:52,429
+But then we read what they told us in private.
+
+25
+00:00:53,089 --> 00:00:55,745
+Not one described what they'd done with the numbers.
+
+26
+00:00:55,825 --> 00:00:58,546
+We were helping people say a thought they hadn't found yet.
+
+27
+00:00:58,956 --> 00:01:01,292
+So the same day, we built the missing step.
+
+28
+00:01:01,372 --> 00:01:03,562
+Say you guessed, and press, help me find it.
+
+29
+00:01:03,722 --> 00:01:05,181
+Which numbers did you use?
+
+30
+00:01:05,491 --> 00:01:06,583
+What did you do with them?
+
+31
+00:01:06,893 --> 00:01:07,946
+And what did you get?
+
+32
+00:01:08,256 --> 00:01:10,130
+Now your friend has somewhere to start.
+
+33
+00:01:10,210 --> 00:01:12,646
+And if saying it out loud is hard, show it big.
+
+34
+00:01:13,056 --> 00:01:15,808
+On your own? Two classmates both say sixteen.
+
+35
+00:01:15,888 --> 00:01:18,038
+Find the question that tells them apart.
+
+36
+00:01:18,118 --> 00:01:21,035
+Then change the garden, and watch their answers split.
+
+37
+00:01:21,495 --> 00:01:23,608
+Plenty of tools work out what you got wrong.
+
+38
+00:01:23,688 --> 00:01:25,033
+Unasked helps you say it.
+
+39
+00:01:25,243 --> 00:01:27,142
+No sign-up. No AI running.
+
+40
+00:01:27,302 --> 00:01:29,668
+Just one sentence, and someone who can help.
+

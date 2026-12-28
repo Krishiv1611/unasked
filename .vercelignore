@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.vercel/
+.claude/
+.env*
+
+# Private working notes.
+/research/
+/plan/
+/PLAN*.md
+/docs/superpowers/
+
+# PowerShell cache some tools leave here
+/Microsoft/

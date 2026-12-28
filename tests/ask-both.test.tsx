@@ -1,0 +1,58 @@
+import { cleanup, render, screen } from "@testing-library/react";
+import { afterEach, expect, it } from "vitest";
+import userEvent from "@testing-library/user-event";
+import { AskBoth } from "@/components/AskBoth";
+
+afterEach(cleanup);
+const button = (name: RegExp) => screen.getByRole("button", { name });
+const words = () => document.body.textContent!;
+it("leaves two possible readings until the reader asks what four means", async () => {
+  const user = userEvent.setup();
+  render(<AskBoth />);
+  expect(words()).toContain("Two examples we wrote.");
+  expect(words()).toContain("I got 16. Did I do it right?");
+  expect(words()).not.toMatch(/tiles|four sides|4 × 4|m²/i);
+  await user.click(button(/calculation/i));
+  expect(screen.getAllByText("4 × 4 = 16")).toHaveLength(2);
+  expect(words()).not.toMatch(/tiles|four sides|m²/i);
+  await user.click(button(/what answer/i));
+  expect(screen.getAllByText("16")).toHaveLength(2);
+  expect(words()).toContain("Both still fit. Ask what a number means.");
+});
+it("lets a visitor test the rule, retry a reply and take the thought to writing", async () => {
+  const user = userEvent.setup();
+  render(<AskBoth />);
+  await user.click(button(/what did you count/i));
+  expect(words()).toContain("Four sides, each 4 metres long.");
+  expect(words()).toContain("Four rows of four 1 m² tiles.");
+  await user.click(button(/^5 m$/));
+  await user.click(button(/which unit/i));
+  expect(words()).toContain("That assumes Bea measured the edge.");
+  await user.click(button(/what did you count/i));
+  expect(words()).toContain("Ari counted 20 m of fence.");
+  expect(words()).toContain("Bea counted 25 m² of ground.");
+  expect(button(/which unit/i).getAttribute("aria-pressed")).toBe("true");
+  await user.click(button(/^4 m$/));
+  expect(words()).toContain("Same number, different units.");
+  await user.click(button(/would fencing/i));
+  expect(words()).toContain("That asks Bea what the fence measures.");
+  expect(words()).toContain("I counted squares inside. Is that what the fence measures?");
+  expect(words()).toContain("I counted four sides. Should my answer be in metres?");
+  expect(screen.getByRole("link", { name: "Write my own question" }).getAttribute("href")).toBe("/ask");
+});
+it("forgets the reveal on question changes and restores focus on restart", async () => {
+  const user = userEvent.setup();
+  render(<AskBoth />);
+  await user.click(button(/what did you count/i));
+  await user.click(button(/^3 m$/));
+  await user.click(button(/would fencing/i));
+  await user.click(button(/calculation/i));
+  expect(words()).not.toMatch(/tiles|four sides|That asks Bea|I counted|m²/i);
+  expect(document.querySelector("svg")).toBeNull();
+  await user.click(button(/what did you count/i));
+  expect(button(/^4 m$/).getAttribute("aria-pressed")).toBe("true");
+  expect(words()).not.toContain("I counted");
+  await user.click(button(/start again/i));
+  expect(document.activeElement).toBe(screen.getByRole("heading", { level: 1 }));
+  expect(words()).not.toContain("Four sides");
+});
