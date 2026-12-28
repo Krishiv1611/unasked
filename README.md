@@ -8,6 +8,7 @@
 Unasked helps a stuck student say what they tried, so a friend has somewhere to start.
 
 <a href="https://unasked-zeta.vercel.app"><img src="docs/media/button-try.svg" alt="Try it live" height="44"></a>
+<a href="https://youtu.be/ZNNgtlQ_6-s"><img src="docs/media/button-film.svg" alt="Watch the film" height="44"></a>
 <a href="https://unasked-zeta.vercel.app/read"><img src="docs/media/button-read.svg" alt="Read the real messages" height="44"></a>
 <a href="docs/JUDGES.md"><img src="docs/media/button-tour.svg" alt="Five-minute tour" height="44"></a>
 
@@ -35,6 +36,8 @@ You can't tell what to write back, because two different students could send exa
 Swap those two replies and neither fits. One sentence decides which is right, and it's missing.
 
 ## See it work
+
+**[Watch the 92-second film](https://youtu.be/ZNNgtlQ_6-s)**, or see the two main ideas here.
 
 **Add one sentence, and you know what to ask. Swap it, and the right reply flips.** [Try it](https://unasked-zeta.vercel.app)
 
